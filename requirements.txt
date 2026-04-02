@@ -1,0 +1,22 @@
+# ─── NL2SQL Clinic — Python Dependencies ─────────────────────────────────────
+# Install all: pip install -r requirements.txt
+
+# ── LLM Provider: Groq ────────────────────────────────────────────────────────
+groq                    # Groq SDK — direct SQL generation via llama-3.3-70b
+
+# ── Vanna 2.0 — used for memory + seeding utilities ──────────────────────────
+vanna>=2.0.0            # Agent memory (DemoAgentMemory), ToolContext, SqliteRunner
+
+# ── FastAPI stack ─────────────────────────────────────────────────────────────
+fastapi                 # REST API framework
+uvicorn[standard]       # ASGI server to run FastAPI
+
+# ── Data & Charts ─────────────────────────────────────────────────────────────
+plotly                  # Chart generation for query results
+pandas                  # Data handling
+
+# ── HTTP client (used by test script) ────────────────────────────────────────
+requests                # Auto-test script calls the API via HTTP
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv           # Loads GROQ_API_KEY from .env file

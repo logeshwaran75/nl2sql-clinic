@@ -1,0 +1,19 @@
+ # Python cache - never push these
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment - too large to push
+venv/
+
+# Secret API keys - NEVER push
+.env
+
+# Folder with random name (c42d0ec...)
+c42d0ec1e6e11801/
+
+# Database journal temp files
+*.db-journal
+*.db-wal
+*.db-shm
